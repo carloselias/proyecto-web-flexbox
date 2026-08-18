@@ -43,7 +43,6 @@ a {
     border-radius: 25%;
 }
 
-
 .menu-principal {
     display: flex;
     gap: 1rem;
@@ -160,7 +159,14 @@ section ul {
     align-self: center;
     font-size: 1rem;
     color: #2a1727;
+    font-weight: bold;
     transition: background 0.1s ease;
+}
+
+.boton-servicio:hover {
+    background: #d2b5a5;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
+    
 }
 
 .seccion-contextual {
@@ -208,8 +214,47 @@ section ul {
     color: #564058;
 }
 
+.formulario-compra {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    background: #fff;
+    border-radius: 18px;
+    padding: 1.5rem;
+    box-shadow: 0 10px 25px rgba(45, 31, 21, 0.08);
+    flex: 1 1 320px;
+    min-width: 800px;
+}
+
+.formulario-compra label {
+    font-weight: bold;
+    color: #4f3a35;
+}
+
+.formulario-compra input,
+.formulario-compra select {
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.mensaje-compra {
+    margin-top: 1rem;
+    padding: 0.9rem 1rem;
+    border-radius: 12px;
+    background: #f4e6f6;
+    color: #3d213f;
+    font-weight: bold;
+    display: none;
+}
+
+.mensaje-compra.visible {
+    display: block;
+}
+
 /* Responsive */
-@media (max-width: 900px) {
+@media (max-width: 720px) {
     .header-principal header,
     .titulo-articulo {
         justify-content: center;

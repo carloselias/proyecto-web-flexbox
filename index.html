@@ -118,6 +118,41 @@
             </aside>
         </div>
 
+        <div class="formulario-compra">
+            <header class ="titulo-formulario">
+                    <h1>Formulario de Compra</h1>
+            </header>
+
+            <section>
+                <h2>Formulario de Reserva de Servicios</h2>
+                <form id="formCompra" method="post">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required><br><br>
+
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" required><br><br>
+
+                    <label for="producto">Producto:</label>
+                    <select id="producto" name="producto" required>
+                        <option value="">Seleccione un producto</option>
+                        <option value="servicio_moda">Servicio de Moda - Q150.00</option>
+                        <option value="acompanamiento_diario">Acompañamiento Diario - Q120.00</option>
+                    </select><br><br>
+
+                    <label for="cantidad">Cantidad:</label>
+                    <input type="number" id="cantidad" name="cantidad" min="1" required><br><br>
+
+                    <input type="submit" value="Comprar">
+                </form>
+
+                <p id="mensajeCompra" class="mensaje-compra" aria-live="polite"></p>
+            </section>
+
+            <footer class="footer-formulario">
+                <p>Todos los campos son obligatorios.</p>
+            </footer>
+        </div>
+
         <div class="contacto">
             <header class ="titulo-contacto">
                     <h1>Contacto</h1>
@@ -144,5 +179,6 @@
         <p>&copy; 2024 Pagina de Moda CSS. Todos los derechos reservados.</p>
     </footer>
 
+    <script src="./script.js"></script>
 </body>
 </html>
